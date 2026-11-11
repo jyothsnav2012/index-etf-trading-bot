@@ -115,5 +115,18 @@
     "exit_price": null,
     "exit_date": null,
     "exit_reason": null
+  },
+  {
+    "symbol": "ITBEES",
+    "entry_price": 35.7599983215332,
+    "units": 941,
+    "remaining_units": 941,
+    "sl": 34.87,
+    "entry_date": "2026-11-11",
+    "status": "OPEN",
+    "leg1_done": false,
+    "exit_price": null,
+    "exit_date": null,
+    "exit_reason": null
   }
 ]
