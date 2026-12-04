@@ -128,5 +128,18 @@
     "exit_price": null,
     "exit_date": null,
     "exit_reason": null
+  },
+  {
+    "symbol": "CPSEETF",
+    "entry_price": 92.3499984741211,
+    "units": 364,
+    "remaining_units": 364,
+    "sl": 90.04,
+    "entry_date": "2026-12-04",
+    "status": "OPEN",
+    "leg1_done": false,
+    "exit_price": null,
+    "exit_date": null,
+    "exit_reason": null
   }
 ]
